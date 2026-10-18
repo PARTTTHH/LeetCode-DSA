@@ -40,5 +40,7 @@ Tracking my DSA prep for backend roles. Started: Aug 2026.
 | 29 | Kth Largest Elemenet in an Array | Arrays / Sorting | Medium | 2026-09-20 | [LeetCode](https://leetcode.com/problems/kth-largest-element-in-an-array/) |
 | 30 | Binary Tree Inorder Traversal | Trees (Recursion) | Easy | 2026-09-29 | [LeetCode](https://leetcode.com/problems/binary-tree-inorder-traversal/) |
 | 31 | Maximum Depth of Binary Tree | Trees (Recursion) | Easy | 2026-10-02 | [LeetCode](https://leetcode.com/problems/maximum-depth-of-binary-tree/) |
+| 32 | Invert Binary Tree | Trees (Recursion) | Easy | 2026-10-18 | [LeetCode](https://leetcode.com/problems/invert-binary-tree/) |
+| 33 | Same Tree | Trees (Recursion) | Easy | 2026-10-18 | [LeetCode](https://leetcode.com/problems/same-tree/) |
 
-**Total solved:** 31
+**Total solved:** 33
