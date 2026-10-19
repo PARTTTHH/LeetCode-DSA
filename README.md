@@ -42,5 +42,6 @@ Tracking my DSA prep for backend roles. Started: Aug 2026.
 | 31 | Maximum Depth of Binary Tree | Trees (Recursion) | Easy | 2026-10-02 | [LeetCode](https://leetcode.com/problems/maximum-depth-of-binary-tree/) |
 | 32 | Invert Binary Tree | Trees (Recursion) | Easy | 2026-10-18 | [LeetCode](https://leetcode.com/problems/invert-binary-tree/) |
 | 33 | Same Tree | Trees (Recursion) | Easy | 2026-10-18 | [LeetCode](https://leetcode.com/problems/same-tree/) |
+| 34 | Symmetric Tree | Trees (Recursion) | Easy | 2026-10-19 | [LeetCode](https://leetcode.com/problems/symmetric-tree/) |
 
-**Total solved:** 33
+**Total solved:** 34
