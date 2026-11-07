@@ -43,5 +43,6 @@ Tracking my DSA prep for backend roles. Started: Aug 2026.
 | 32 | Invert Binary Tree | Trees (Recursion) | Easy | 2026-10-18 | [LeetCode](https://leetcode.com/problems/invert-binary-tree/) |
 | 33 | Same Tree | Trees (Recursion) | Easy | 2026-10-18 | [LeetCode](https://leetcode.com/problems/same-tree/) |
 | 34 | Symmetric Tree | Trees (Recursion) | Easy | 2026-10-19 | [LeetCode](https://leetcode.com/problems/symmetric-tree/) |
+| 35 | Path Sum | Trees (Recursion) | Easy | 2026-11-07 | [LeetCode](https://leetcode.com/problems/path-sum/) |
 
-**Total solved:** 34
+**Total solved:** 35
