@@ -44,5 +44,6 @@ Tracking my DSA prep for backend roles. Started: Aug 2026.
 | 33 | Same Tree | Trees (Recursion) | Easy | 2026-10-18 | [LeetCode](https://leetcode.com/problems/same-tree/) |
 | 34 | Symmetric Tree | Trees (Recursion) | Easy | 2026-10-19 | [LeetCode](https://leetcode.com/problems/symmetric-tree/) |
 | 35 | Path Sum | Trees (Recursion) | Easy | 2026-11-07 | [LeetCode](https://leetcode.com/problems/path-sum/) |
+| 36 | Remove Duplicates from Sorted Array | Two Pointers (read/write) | Easy | 2026-12-16 | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) |
 
-**Total solved:** 35
+**Total solved:** 36
