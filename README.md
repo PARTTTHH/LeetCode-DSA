@@ -47,5 +47,6 @@ Tracking my DSA prep for backend roles. Started: Aug 2026.
 | 36 | Remove Duplicates from Sorted Array | Two Pointers (read/write) | Easy | 2026-12-16 | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) |
 | 37 | Remove Element | Two Pointers | Easy | 2026-12-17 | [LeetCode](https://leetcode.com/problems/remove-element/) |
 | 38 | Merge Sorted Array | Two Pointers | Easy | 2026-12-17 | [LeetCode](https://leetcode.com/problems/merge-sorted-array/) |
+| 39 | Sorted Colors | Two Pointers | Medium | 2026-12-18 | [LeetCode](https://leetcode.com/problems/sorted-colors/) |
 
-**Total solved:** 38
+**Total solved:** 39
