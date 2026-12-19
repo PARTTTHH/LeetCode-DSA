@@ -1,8 +1,5 @@
 class Solution:
     def removeElement(self, nums: list[int], val: int) -> int:
-        
-        if not nums:
-            return None
 
         left = 0
         right = len(nums) 
@@ -16,4 +13,4 @@ class Solution:
             else:
                 left += 1
         
-        return right
+        return right 
