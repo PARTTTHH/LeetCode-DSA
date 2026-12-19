@@ -48,5 +48,6 @@ Tracking my DSA prep for backend roles. Started: Aug 2026.
 | 37 | Remove Element | Two Pointers | Easy | 2026-12-17 | [LeetCode](https://leetcode.com/problems/remove-element/) |
 | 38 | Merge Sorted Array | Two Pointers | Easy | 2026-12-17 | [LeetCode](https://leetcode.com/problems/merge-sorted-array/) |
 | 39 | Sorted Colors | Two Pointers | Medium | 2026-12-18 | [LeetCode](https://leetcode.com/problems/sorted-colors/) |
+| 40 | Trapping Rain Water | Two Pointers | Hard | 2026-12-19 | [LeetCode](https://leetcode.com/problems/trapping-rain-water/) |
 
-**Total solved:** 39
+**Total solved:** 40
