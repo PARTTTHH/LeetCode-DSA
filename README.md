@@ -49,6 +49,7 @@ Tracking my DSA prep for backend roles. Started: Aug 2026.
 | 38 | Merge Sorted Array | Two Pointers | Easy | 2026-12-17 | [LeetCode](https://leetcode.com/problems/merge-sorted-array/) |
 | 39 | Sorted Colors | Two Pointers | Medium | 2026-12-18 | [LeetCode](https://leetcode.com/problems/sorted-colors/) |
 | 40 | Trapping Rain Water | Two Pointers | Hard | 2026-12-19 | [LeetCode](https://leetcode.com/problems/trapping-rain-water/) |
-| 41 | Max Consecutive Ones | Arrays (Running Count) | Easy | 2026-12-20 | [LeetCode]() |
+| 41 | Max Consecutive Ones | Arrays (Running Count) | Easy | 2026-12-20 | [LeetCode](https://leetcode.com/problems/max-consecutive-ones/) |
+| 42 | Max Sum Subarray of Size K | Siding Window (fixed size) | Easy | 2026-12-20 | [GeeksforGeeks](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1) |
 
-**Total solved:** 41
+**Total solved:** 42
