@@ -52,5 +52,6 @@ Tracking my DSA prep for backend roles. Started: Aug 2026.
 | 41 | Max Consecutive Ones | Arrays (Running Count) | Easy | 2026-12-20 | [LeetCode](https://leetcode.com/problems/max-consecutive-ones/) |
 | 42 | Max Sum Subarray of Size K | Siding Window (fixed size) | Easy | 2026-12-20 | [GeeksforGeeks](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1) |
 | 43 | Subarray Product less than K | Siding Window | Medium | 2026-12-22 | [LeetCode](https://leetcode.com/problems/subarray-product-less-than-k/) |
+| 44 | Sliding Window maximum | Sliding Window (monotonic deque) | Hard | 2026-12-23 | [LeetCode](https://leetcode.com/problems/sliding-window-maximum/) |
 
-**Total solved:** 43
+**Total solved:** 44
