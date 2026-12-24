@@ -53,5 +53,6 @@ Tracking my DSA prep for backend roles. Started: Aug 2026.
 | 42 | Max Sum Subarray of Size K | Siding Window (fixed size) | Easy | 2026-12-20 | [GeeksforGeeks](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1) |
 | 43 | Subarray Product less than K | Siding Window | Medium | 2026-12-22 | [LeetCode](https://leetcode.com/problems/subarray-product-less-than-k/) |
 | 44 | Sliding Window maximum | Sliding Window (monotonic deque) | Hard | 2026-12-23 | [LeetCode](https://leetcode.com/problems/sliding-window-maximum/) |
+| 45 | Fruit Into Baskets | Sliding Window (variable) | Medium | 2026-12-24 | [LeetCode](https://leetcode.com/problems/fruit-into-baskets/) |
 
-**Total solved:** 44
+**Total solved:** 45
