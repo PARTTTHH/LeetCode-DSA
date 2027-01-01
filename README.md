@@ -59,5 +59,6 @@ Tracking my DSA prep for backend roles. Started: Aug 2026.
 | 48 | Matrix Block Sum | 2D Prefix Sum | Medium | 2026-12-29 | [LeetCode](https://leetcode.com/problems/matrix-block-sum/) |
 | 49 | Continuous Subarray Sum | Prefix Sum (rem) + Hash map | Medium | 2027-1-1 | [LeetCode](https://leetcode.com/problems/continuous-subarray-sum/) |
 | 50 | Subarray Sums Divisible by K | Prefix Sum (rem) + Hash map | Medium | 2027-1-1 | [LeetCode](https://leetcode.com/problems/subarray-sums-divisible-by-k/) |
+| 51 | Find Pivot Index | Prefix Sum (left_sum and right_sum) | Easy | 2027-1-1 | [LeetCode]() |
 
-**Total solved:** 50
+**Total solved:** 51
