@@ -58,5 +58,6 @@ Tracking my DSA prep for backend roles. Started: Aug 2026.
 | 47 | Subarray Sum Equals K | Prefix Sum + Hash map | Medium | 2026-12-27 | [LeetCode](https://leetcode.com/problems/subarray-sum-equals-k/) |
 | 48 | Matrix Block Sum | 2D Prefix Sum | Medium | 2026-12-29 | [LeetCode](https://leetcode.com/problems/matrix-block-sum/) |
 | 49 | Continuous Subarray Sum | Prefix Sum (rem) + Hash map | Medium | 2027-1-1 | [LeetCode](https://leetcode.com/problems/continuous-subarray-sum/) |
+| 50 | Subarray Sums Divisible by K | Prefix Sum (rem) + Hash map | Medium | 2027-1-1 | [LeetCode](https://leetcode.com/problems/subarray-sums-divisible-by-k/) |
 
-**Total solved:** 49
+**Total solved:** 50
